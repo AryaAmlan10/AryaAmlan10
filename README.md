@@ -14,7 +14,7 @@ Email  Me 👉🏻 ✉️ **aryaamlan10@gmail.com**  for Collaborations/Poject o
 - 📫 How to reach me:Through my Email or LinkedIn.
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I don't just analyze data; I look for the stories hidden inside it.
--->
+
 
 
 ## 🌐 Socials:
